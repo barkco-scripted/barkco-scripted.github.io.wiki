@@ -6,14 +6,12 @@ Go to https://github.com/new
 ## Fork a repository
 Go to the project you want to fork and click "Fork"
 
-## Commit changes
-`git commit -am "a message about the commit"`
-
-## Push changes to github
-`git push origin master`
-
-## Pull changes from github
-`git pull origin master`
+## Command line
+```git
+git commit -am "a message about the commit" # commit changes
+git push origin master                      # push local changes to github
+git pull origin master                      # pull github changes to local code
+```
 
 # Javascript
 
