@@ -94,3 +94,45 @@ Address 1
   country: UK
 **/
 ```
+
+## Events with jQuery
+
+```javascript
+  $( document ).ready(function() {
+    console.log( "The page loaded and is ready for javascript" );
+  });
+
+  $('#saveButton').click(function() {
+   console.log('The button with id 'saveButton' was clicked');
+  });
+```
+
+# HTML
+
+## Basic page structure
+```
+<html>
+<head>
+  <title>Page Title</title>
+  <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+<h1>Heading</h1>
+<p>Paragraph</p>
+
+<img src='https://scontent-iad3-1.cdninstagram.com/t51.2885-15/e35/16123771_1315960748481926_2273542222332821504_n.jpg' alt='Image tag' width='200px' />
+
+
+<a href='https://bit.ly/ScriptEd'>Script Ed Link</a>
+
+<ul>
+ <li>Unordered</li>
+ <li>List</li>
+</ul>
+<ol>
+ <li>Ordered</li>
+ <li>List</li>
+</ol>
+
+</body>
+</html>
